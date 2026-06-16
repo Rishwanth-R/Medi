@@ -1,0 +1,105 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: ['class', '[data-theme="dark"]'],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: 'var(--color-primary)',
+          light: 'var(--color-primary-light)',
+          dark: 'var(--color-primary-dark)',
+        },
+        secondary: {
+          DEFAULT: 'var(--color-secondary)',
+          light: 'var(--color-secondary-light)',
+        },
+        accent: {
+          DEFAULT: 'var(--color-accent)',
+          light: 'var(--color-accent-light)',
+        },
+        surface: 'var(--color-surface)',
+        card: 'var(--color-card)',
+        'text-primary': 'var(--color-text)',
+        'text-secondary': 'var(--color-text-secondary)',
+        muted: 'var(--color-muted)',
+        border: 'var(--color-border)',
+        success: {
+          DEFAULT: 'var(--color-success)',
+          light: 'var(--color-success-light)',
+        },
+        warning: {
+          DEFAULT: 'var(--color-warning)',
+          light: 'var(--color-warning-light)',
+        },
+        danger: {
+          DEFAULT: 'var(--color-danger)',
+          light: 'var(--color-danger-light)',
+        },
+        emergency: 'var(--color-emergency)',
+      },
+      fontFamily: {
+        display: ['Nunito', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
+      fontSize: {
+        'display': ['2.5rem', { lineHeight: '1.2', fontWeight: '700', letterSpacing: '-0.02em' }],
+        'h1': ['2rem', { lineHeight: '1.3', fontWeight: '700' }],
+        'h2': ['1.5rem', { lineHeight: '1.35', fontWeight: '600' }],
+        'h3': ['1.25rem', { lineHeight: '1.4', fontWeight: '600' }],
+        'body-lg': ['1.125rem', { lineHeight: '1.6', fontWeight: '400' }],
+        'body': ['1rem', { lineHeight: '1.6', fontWeight: '400' }],
+        'caption': ['0.875rem', { lineHeight: '1.5', fontWeight: '400' }],
+        'label': ['0.75rem', { lineHeight: '1.5', fontWeight: '600', letterSpacing: '0.08em' }],
+      },
+      borderRadius: {
+        'card': '12px',
+        'modal': '20px',
+        'sheet': '28px',
+        'pill': '9999px',
+      },
+      boxShadow: {
+        'sm': 'var(--shadow-sm)',
+        'md': 'var(--shadow-md)',
+        'lg': 'var(--shadow-lg)',
+        'xl': 'var(--shadow-xl)',
+        'glow-primary': 'var(--glow-primary)',
+        'glow-coral': 'var(--glow-coral)',
+        'glow-teal': 'var(--glow-teal)',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      animation: {
+        'shimmer': 'shimmer 1.5s linear infinite',
+        'float': 'float 3s ease-in-out infinite',
+        'float-delayed': 'float-delayed 4s ease-in-out infinite',
+        'pulse-emergency': 'pulse-emergency 800ms ease-in-out infinite',
+        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+        'fade-in-up': 'fade-in-up 0.5s ease-out forwards',
+        'fade-in': 'fade-in 0.3s ease-out forwards',
+        'slide-up': 'slide-up 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+        'bounce-dot': 'bounce-dot 1.4s infinite ease-in-out both',
+      },
+      zIndex: {
+        'dropdown': '10',
+        'sticky': '20',
+        'overlay': '30',
+        'modal': '40',
+        'toast': '50',
+        'emergency': '60',
+      },
+    },
+  },
+  plugins: [],
+}
